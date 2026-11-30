@@ -36,6 +36,13 @@ function Footer() {
         >
           <FaTwitter />
         </a>
+        <a
+          href="mailto:bahati@example.com"
+          className="flex items-center justify-center w-[45px] h-[45px] rounded-full bg-white/5 text-slate-400 text-2xl transition-all duration-300 hover:text-white hover:-translate-y-1 hover:bg-blue-500"
+          aria-label="Email"
+        >
+          ✉️
+        </a>
       </div>
       <button
         className='absolute right-10 top-1/2 -translate-y-1/2 bg-blue-500 text-white w-[45px] h-[45px] rounded-full flex items-center justify-center cursor-pointer transition-all duration-300 text-xl shadow-lg shadow-black/30 border-none hover:bg-blue-600 hover:scale-110 md:fixed md:bottom-[30px] md:right-[20px] md:top-auto md:translate-y-0 md:z-50 max-md:fixed max-md:bottom-[30px] max-md:right-[20px] max-md:top-auto max-md:translate-y-0 max-md:z-50'
